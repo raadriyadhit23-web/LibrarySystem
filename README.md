@@ -1,2 +1,2 @@
 # LibrarySystem
-ss
+this system helps users manage library books
